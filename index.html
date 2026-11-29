@@ -75,6 +75,16 @@
     .project p{color:#dceae6}
     .project .eyebrow{background:rgba(255,255,255,.12);color:white}
     .project .btn{background:white;color:#143f37;border-color:white}
+    .research-files{max-width:100%;min-width:0}
+    .research-files summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .research-files summary::-webkit-details-marker{display:none}
+    .research-files summary::after{content:"+";margin-left:auto}
+    .research-files[open] summary::after{content:"−"}
+    .research-files[open]{flex-basis:100%}
+    .file-list{display:grid;gap:8px;margin-top:12px}
+    .file-list a{display:flex;flex-direction:column;padding:12px 16px;border:1px solid rgba(255,255,255,.28);border-radius:10px;color:white;text-decoration:none;overflow-wrap:anywhere}
+    .file-list a:hover,.file-list a:focus-visible{background:rgba(255,255,255,.1)}
+    .file-list span{color:#dceae6;font-size:.85rem}
     .timeline{display:grid;gap:12px}
     .item{display:grid;grid-template-columns:170px 1fr;gap:22px;padding:20px 0;border-bottom:1px solid var(--line)}
     .item:last-child{border-bottom:0}
@@ -120,7 +130,7 @@
     </p>
     <div class="actions">
       <a class="btn primary" href="#project">View flagship project</a>
-      <a class="btn" href="Vito_Vito_Leone_Portfolio_Food_Systems_2026_v3.pdf">Download portfolio PDF</a>
+      <a class="btn" href="Vito_Vito_Leone_Portfolio_Food_Systems_2026_v4.pdf">Download portfolio PDF</a>
       <a class="btn" href="Vito_Vito_Leone_Scientific_CV_EN_2026_v2.pdf">Download scientific CV (EN)</a>
     </div>
   </div>
@@ -152,7 +162,16 @@
         </p>
         <div class="actions">
           <a class="btn" href="https://doi.org/10.5281/zenodo.24646688">Read published report v2.1</a>
-          <a class="btn" href="https://zenodo.org/records/24646688">Report &amp; supplementary files</a>
+          <details class="research-files">
+            <summary class="btn">Report &amp; supplementary files</summary>
+            <div class="file-list">
+              <a href="https://zenodo.org/records/24646688/files/ISMO_Technical_Report_v2.1_2026-11-29.pdf?download=1"><strong>Technical Report v2.1</strong><span>PDF · Full scientific report</span></a>
+              <a href="https://zenodo.org/records/24646688/files/aggregate_results.csv?download=1"><strong>Aggregate results</strong><span>CSV · Food indicators and counts</span></a>
+              <a href="https://zenodo.org/records/24646688/files/wholegrain_sensitivity.csv?download=1"><strong>Wholegrain sensitivity analysis</strong><span>CSV · Alternative coding scenarios</span></a>
+              <a href="https://zenodo.org/records/24646688/files/README.txt?download=1"><strong>Research documentation</strong><span>TXT · File descriptions and study scope</span></a>
+              <a href="https://zenodo.org/records/24646688/files/SHA256SUMS.txt?download=1"><strong>Integrity checksums</strong><span>TXT · SHA-256 file verification</span></a>
+            </div>
+          </details>
         </div>
       </div>
 
